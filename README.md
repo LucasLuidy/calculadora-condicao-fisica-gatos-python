@@ -4,7 +4,7 @@ Programa em Python que calcula o Percentual de Gordura Corporal Felina (PGCF) a 
 ### Sobre a atividade
 Este projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. O exercício propunha uma aplicação de avaliação corporal de gatos, em um cenário de uma ONG de proteção animal, para praticar estruturas de repetição e decisão.
 
-A entrega pedia versões em **C** e **Python** e uma simulação com pelo menos quatro animais. Na versão em Python, a orientação era trabalhar com variáveis simples, sem listas, tuplas ou dicionários. Por isso, o programa calcula os totais e as médias usando contadores e somas acumuladas durante a leitura dos dados. [Ver a versão em C]()
+A entrega pedia versões em **C** e **Python** e uma simulação com pelo menos quatro animais. Na versão em Python, a orientação era trabalhar com variáveis simples, sem listas, tuplas ou dicionários. Por isso, o programa calcula os totais e as médias usando contadores e somas acumuladas durante a leitura dos dados. [Ver a versão em C](https://github.com/LucasLuidy/calculadora-condicao-fisica-gatos-c)
 
 ### Como funciona
 Primeiro, você informa a quantidade de gatos. Depois, para cada animal, o programa pede duas medidas em centímetros.
