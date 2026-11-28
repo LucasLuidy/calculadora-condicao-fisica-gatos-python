@@ -70,3 +70,5 @@ As medidas são verificadas e precisam ser maiores que zero. A quantidade de gat
 
 ### Referência da atividade
 O enunciado foi baseado no artigo Comparação dos diferentes métodos de avaliação corporal em felinos, de Aptekmann e colaboradores, publicado na Revista Brasileira de Medicina Veterinária, volume 36, número 2, páginas 215–218, em 2014.
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)](https://github.com/LucasLuidy?tab=repositories&language=python)
